@@ -65,7 +65,7 @@ https://www.sleepfoundation.org/professionals/sleep-america-polls/2008-sleep-per
 
 ## 4.0 Information Visualizations
 
-![A data visual of sleep patterns in college students](images/collegeVisual.jpg)  
+![A data visual of sleep patterns in college students](Info-201-Group-Project/images/collegeVisual.jpg)  
 Figure 1: This graphic shows statistics specific to students about their sleeping habits and why they have them. We plan to make a similar visualization representing sleep correlations with specific jobs, education, and salaries. In our project, we would like to implement something similar.
 
 ![A data visual of sleep patterns per state in America](images/StateVisual.png)  
