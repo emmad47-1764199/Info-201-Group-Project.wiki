@@ -43,7 +43,7 @@ Autumn 2019
 ### *American College Health Association - National College Health Assessment*
 
 **Description:**  
-The ACHA-National College Health Assessment is a nationally recognized research survey that covers a wide range of health issues about college students. It has large enough polls and provides sufficient evidence for the correlation between college students’ academic performance and several factors.
+>The ACHA-National College Health Assessment is a nationally recognized research survey that covers a wide range of health issues about college students. It has large enough polls and provides sufficient evidence for the correlation between college students’ academic performance and several factors.
 
 **Link:**   
 https://www.acha.org/NCHA/ACHA-NCHA_Data/Publications_and_Reports/NCHA/Data/Reports_ACHA-NCHAIIc.aspx
@@ -55,7 +55,7 @@ https://www.acha.org/NCHA/ACHA-NCHA_Data/Publications_and_Reports/NCHA/Data/Repo
 ### *2008 Sleep, Performance and the Workplace*
 
 **Description:**   
-A nationwide survey of Americans conducted by the National Sleep Foundation on how much sleep they get and how it effects their daily lives with tasks such as work, driving, sex life, and life at home.
+>A nationwide survey of Americans conducted by the National Sleep Foundation on how much sleep they get and how it effects their daily lives with tasks such as work, driving, sex life, and life at home.
 
 **Link:**  
 https://www.sleepfoundation.org/professionals/sleep-america-polls/2008-sleep-performance-and-workplace
@@ -68,7 +68,7 @@ https://www.sleepfoundation.org/professionals/sleep-america-polls/2008-sleep-per
 ![A data visual of sleep patterns in college students](https://i.pinimg.com/originals/8a/2b/bc/8a2bbcdfc909555e43d136caf5e79795.jpg)  
 Figure 1: This graphic shows statistics specific to students about their sleeping habits and why they have them. We plan to make a similar visualization representing sleep correlations with specific jobs, education, and salaries. In our project, we would like to implement something similar.
 
-![A data visual of sleep patterns per state in America](images/StateVisual.png)  
+![A data visual of sleep patterns per state in America](https://www.cdc.gov/sleep/images/datastatistics/Short_Sleep_US-Map_2014_Factsheets.jpg)  
 Figure 2: This graphic shows the sleep deprivation statistic of each state in the U.S. In our project, we propose to create a similar information visualization and allow users to explore state-level details.
 
 ## 5.0 Team Coordination
@@ -79,32 +79,38 @@ Figure 2: This graphic shows the sleep deprivation statistic of each state in th
 ### Individual goals/roles:
 **Jocelyn:**  
 - **Goals**:  
- Gather and analyze data on a topic of which the resulting analytics can benefit society and provide interesting results. Also, I’d like to produce the findings on Github in such a way that it may be displayed as a project on my resume or Linkedin profile.
+Gather and analyze data on a topic of which the resulting analytics can benefit society and provide interesting results. Also, I’d like to produce the findings on Github in such a way that it may be displayed as a project on my resume or Linkedin profile.
 
-- **Roles**: data organizer, coder, and designer.
+- **Roles**:  
+Data organizer, coder, and designer.
 
 **Rae**:   
 - **Goals**:  
 Explore how important the role of sleeping could be for everyone's life and acknowledge myself its importance as I really have trouble dealing with sleeping. Manage the skill playing with data, especially data visualization, which is the topic I've been interested for so long. I hope our project could be presented beautifully to other people at the very end.
 
-- **Roles**:  Present the dat a in a meaningful and understandable fashion.
+- **Roles**:  
+Present the data in a meaningful and understandable fashion.
 
 **Balqisa**:
 
-- **Goals**: Produce good quality work and gain relevant data science skills.
+- **Goals**:  
+Produce good quality work and gain relevant data science skills.
 
-- **Roles**: Primarily researching to find both reliable data for our study and other sources to understand the stake of the sleep problem around the world.
+- **Roles**:  
+Primarily researching to find both reliable data for our study and other sources to understand the stake of the sleep problem around the world.
 
 **Emma**:
-- **Goals**: Analyze and present data in a way that can have an impact on the way my audience values sleep and have a deeper understanding myself about the importance of sleep.
+- **Goals**:  
+Analyze and present data in a way that can have an impact on the way my audience values sleep and have a deeper understanding myself about the importance of sleep.
 
-- **Roles**: Focus on analyzing data to learn the correlation between sleep, health, and happiness.
+- **Roles**:  
+Focus on analyzing data to learn the correlation between sleep, health, and happiness.
 
 ### Weekly Communication Commitment:
 >At our group meeting every week, we decide who needs to do what tasks by a certain deadline. We then use a group chat to communicate whenever there are any questions or concerns along the way.
 
 ### Commitment on feedback, teamwork, communication  and challenges:
-> We have a commitment to be honest with each other and to give critical feedback in a kind manner and to ensure that we continue to give feedback, we have decided that at the end of each meeting we will start off by each commenting on something that we could do better as a group and then each commenting on something that we like about what we have done so far with our project.
+> We have a commitment to be honest with each other and to give critical feedback in a kind manner. To ensure that we continue to give feedback, we have decided that at the end of each meeting we will start off by each commenting on something that we could do better as a group and then each comment on something that we like about what we have done so far with our project.
 
 ## 6.0 Questions for Teaching Team
 > First of all, we are open to any suggestions that you have for our project.
